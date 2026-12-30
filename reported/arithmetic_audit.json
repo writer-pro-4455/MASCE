@@ -1,0 +1,67 @@
+{
+  "evidence": "manuscript aggregate arithmetic only",
+  "partition_sums_match": true,
+  "column_sums_match": true,
+  "condition_means": {
+    "MASCE Det.": {
+      "computed_pct": 92.5714,
+      "reported_pct": 92.6,
+      "matches_1dp": true
+    },
+    "MASCE OCR": {
+      "computed_pct": 94.475,
+      "reported_pct": 94.5,
+      "matches_1dp": true
+    },
+    "VisionAssist Det.": {
+      "computed_pct": 86.0429,
+      "reported_pct": 86.0,
+      "matches_1dp": true
+    },
+    "NaviSense Det.": {
+      "computed_pct": 82.9286,
+      "reported_pct": 82.9,
+      "matches_1dp": true
+    },
+    "OCRNav OCR": {
+      "computed_pct": 89.2857,
+      "reported_pct": 89.3,
+      "matches_1dp": true
+    },
+    "LLaVA Det.": {
+      "computed_pct": 87.1714,
+      "reported_pct": 87.2,
+      "matches_1dp": true
+    },
+    "MobileVLM Det.": {
+      "computed_pct": 84.8,
+      "reported_pct": 84.8,
+      "matches_1dp": true
+    },
+    "MobileVLM OCR": {
+      "computed_pct": 86.1286,
+      "reported_pct": 86.1,
+      "matches_1dp": true
+    },
+    "SmartCane Det.": {
+      "computed_pct": 75.8857,
+      "reported_pct": 75.9,
+      "matches_1dp": true
+    },
+    "HapticSight Det.": {
+      "computed_pct": 77.4429,
+      "reported_pct": 77.4,
+      "matches_1dp": true
+    }
+  },
+  "board_stage_sums": {
+    "Raspberry Pi 4B": {
+      "stage_sum_ms": 214.0,
+      "reported_ms": 214.0
+    },
+    "Jetson Nano": {
+      "stage_sum_ms": 163.0,
+      "reported_ms": 163.0
+    }
+  }
+}

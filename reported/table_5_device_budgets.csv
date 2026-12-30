@@ -1,0 +1,9 @@
+Parameter,Raspberry Pi 4B,Jetson Nano,Target Budget,Within reported budget
+Total latency (end-to-end),214 ms,163 ms,≤ 250 ms,Yes
+Detection inference time,78 ms,54 ms,≤ 100 ms,Yes
+OCR inference time,61 ms,43 ms,≤ 80 ms,Yes
+Fusion + reasoning time,52 ms,41 ms,≤ 60 ms,Yes
+Feedback dispatch time,23 ms,25 ms,≤ 30 ms,Yes
+Power consumption,6.2 W,9.8 W,≤ 15 W,Yes
+Peak RAM usage,2.9 GB,3.1 GB,≤ 4 GB,Yes
+Model storage footprint,214 MB,214 MB,≤ 512 MB,Yes

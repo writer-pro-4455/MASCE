@@ -1,0 +1,11 @@
+{
+  "provenance": "MASCE revised manuscript, Tables 2–4; not a recovered training configuration",
+  "detector": {"backbone": "MobileNetV3-Small", "head": "anchor-free single-stage", "input_wh": [640,480], "nms_iou": 0.45, "score_cutoff": 0.55},
+  "ocr": {"input_hw": [32,128], "channels": 1, "rectification": "affine STN", "encoder": "four-layer CNN", "decoder": "LSTM+CTC", "dictionary": null},
+  "branch_confidence_weights": [0.6,0.4],
+  "fusion": {"speech": "distilled wav2vec 2.0", "vision_language": "distilled LLaVA-1.5-derived", "dimension": 512, "heads": 8, "epochs_reported": 18, "checkpoint_ids": null},
+  "router": {"threshold": 0.72, "weights": null, "missing_text_policy": "reference implementation clarifies"},
+  "urgency": {"tier_scores": null, "actuator_settings": null},
+  "original_seed": null,
+  "original_optimizer": null
+}

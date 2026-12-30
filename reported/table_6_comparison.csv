@@ -1,0 +1,11 @@
+Method,Det. mAP (Indoor),Det. mAP (Outdoor),OCR Acc.,Latency (ms),Task Comp.,User Sat.,Priv.,Haptic,Cloud-Free
+MASCE (proposed),94.7%,93.1%,96.3%,187,91.4%,4.6/5.0,Yes,Yes,Yes
+SmartCane-AI [baseline 1],81.2%,78.4%,—,312,74.3%,3.8/5.0,Partial,No,Yes
+VisionAssist-Cloud,90.3%,88.6%,91.8%,820,85.2%,4.1/5.0,No,No,No
+NaviSense-Edge,87.4%,84.9%,—,241,81.7%,3.9/5.0,Yes,Partial,Yes
+OCRNav-Fusion,83.6%,80.2%,93.4%,465,79.8%,3.7/5.0,No,No,No
+AudioGuide-DNN,79.8%,76.3%,—,198,71.2%,3.6/5.0,Yes,No,Yes
+LLaVA-Assist,91.4%,89.7%,90.2%,"1,240",83.5%,4.2/5.0,No,No,No
+CLIP-Nav,88.9%,86.1%,—,540,80.4%,3.9/5.0,No,No,No
+HapticSight-v2,82.3%,79.8%,—,275,76.1%,4.0/5.0,Yes,Yes,Yes
+MobileVLM-Assist,89.6%,87.2%,89.7%,390,82.9%,4.0/5.0,Partial,No,Partial

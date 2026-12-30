@@ -1,0 +1,10 @@
+Component,Specification,Parameters,Input Dimension,Output
+Detection backbone,MobileNetV3-Small,2.5 M,640×480×3,Feature map
+Detection head,Single-stage anchor-free,0.4 M,Feature map,BBox + class
+NMS IoU threshold,0.45,—,Proposals,Filtered set
+Detection confidence cutoff,0.55,—,Scores,Accepted detections
+STN localization net,6-param affine,0.1 M,Text patch,Corrected patch
+Text encoder,4-layer CNN,1.2 M,32×128×1,256-dim sequence
+Text decoder,CTC + LSTM,0.8 M,Sequence,Character string
+Branch weight (detection),0.60,—,—,Confidence blend
+Branch weight (text),0.40,—,—,Confidence blend

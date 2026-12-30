@@ -1,0 +1,18 @@
+Citation,Evidence/data scope,Method,Contribution to the field,Relevance / limitation
+"(Adam et al., 2025)",Object-detection benchmark,Deep transfer learning,Assistive object recognition,Technical evaluation; user safety not established
+"(Gladis et al., 2024)",Indoor/outdoor recognition,Attention-augmented YOLO,Obstacle-category detection in different settings,Does not benchmark bilingual reasoning
+"(Obayya et al., 2025)",Indoor object detection,YOLO with recurrent networks,Indoor assistive perception,Scope differs from multimodal interaction
+"(Said et al., 2023)",Obstacle detection experiments,Deep-learning detector,Navigation-oriented obstacle recognition,Not an end-to-end conversational evaluation
+"(Wang et al., 2024)",Obstacle detection evaluation,YOLO-OD,Navigation-oriented recognition,Different model and test protocol
+"(Kuriakose et al., 2023)",Smartphone prototype,Deep learning-based navigation,Portable scene and obstacle assistance,Different hardware and output scope
+"(Chen et al., 2023)",Wearable prototype,"Recognition, ranging and tactile cues",Links obstacle distance to feedback,Not a bilingual OCR/conversation benchmark
+"(Yu & Saniie, 2025)",Indoor assistive system,Multi-level spatial awareness,Supports indoor activities,Different task and deployment scope
+"(Ricci et al., 2024)",Virtual reality; simulated vision loss,Audio and haptic training,Multisensory navigation evaluation,Not an actual visual-disability cohort
+"(Okolo et al., 2024)",Review of assistive systems,Literature synthesis,Navigation assistance challenges,Not an experimental baseline
+"(Surantha & Sutisna, 2025)",Edge recognition literature,Deployment considerations,Hardware and model trade-offs,Not a user study
+"(Howard et al., 2019)",Image recognition benchmarks,MobileNetV3,Resource-aware visual backbone,"Established component, not MASCE novelty"
+"(Jaderberg et al., 2015)",Vision benchmarks,Spatial transformer,Learned geometric rectification,Established OCR-supporting technique
+"(Graves et al., 2006)",Sequence labelling experiments,CTC,Unsegmented sequence transcription,Established loss/decoder principle
+"(Baevski et al., 2020)",Speech recognition benchmarks,wav2vec 2.0,Self-supervised speech representations,Not verification of MASCE’s distilled encoder
+"(Liu et al., 2024)",Visual instruction benchmarks,LLaVA-1.5,Vision–language instruction tuning,Does not establish on-board MASCE execution
+"(Yin et al., 2024)",MLLM literature,Survey,Categorizes multimodal architectures,"Review, not standardized edge benchmark"

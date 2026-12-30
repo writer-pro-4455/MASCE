@@ -1,0 +1,9 @@
+Component,Specification,Dimension,Dropout,Notes
+Speech encoder,Wav2Vec2-Base distilled,768-dim,0.1,Frozen during fine-tuning
+Vision–language model,LLaVA-1.5 distilled,512-dim,0.15,Fine-tuned on assistive corpus
+Attention heads,8 heads,64-dim each,—,Scaled dot-product
+Fusion projection,Linear + LayerNorm,512-dim,0.1,Concat → projection
+Confidence threshold,0.72,—,—,Reported cutoff; selection record unavailable
+Clarification templates,12 structured prompts,—,—,"Object, text, navigation types"
+Fine-tuning corpus,"14,800 assistive QA pairs",—,—,"Indoor, outdoor and document entries reported in Table 2"
+Training epochs,18,—,—,Reported; stopping criterion not documented

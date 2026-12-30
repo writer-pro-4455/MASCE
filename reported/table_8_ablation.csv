@@ -1,0 +1,11 @@
+Ablation Configuration,Det. mAP,OCR Acc.,Task Comp.,User Sat.,Incorrect Nav. Rate,Overload Events/Session
+Full MASCE,94.7%,96.3%,91.4%,4.6,3.2%,1.2
+Without spatial transformer,94.6%,88.1%,87.3%,4.3,4.1%,1.9
+Without confidence-aware layer,94.7%,96.3%,87.6%,4.1,9.3%,2.8
+Without haptic tier,94.7%,96.3%,88.9%,3.7,3.2%,4.8
+Without cross-modal attention,91.3%,94.8%,84.2%,3.9,5.7%,2.4
+Without CLAHE preprocessing,90.8%,92.6%,82.7%,3.8,6.4%,2.7
+Without dual-branch (det. only),94.6%,—,76.4%,3.5,—,3.1
+Without dual-branch (OCR only),—,96.1%,74.8%,3.4,—,3.6
+Single-stage feedback only,93.9%,95.7%,86.1%,3.6,3.8%,5.2
+Cloud-routed inference,94.5%,96.0%,82.3%,3.5,3.4%,2.1
